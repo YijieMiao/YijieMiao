@@ -16,7 +16,7 @@ Mathematics at Southeast University
 
 东南大学数学系学生。关注**微分几何、几何分析，以及数学证明的形式化**。
 
-我的研究涉及几何分析中的梯度估计与非线性方程，最近在学习 **Geometric Measure Theory (GMT)** 与 **Scalar Curvature**。
+最近在学习 **Geometric Measure Theory (GMT)** 与 **Scalar Curvature**。
 
 个人主页收录了我的论文、课程笔记，以及阅读与讨论中积累的数学资料。
 
