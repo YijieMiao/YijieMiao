@@ -57,7 +57,7 @@ Mathematics at Southeast University
 <details>
 <summary>English introduction</summary>
 
-I am a mathematics student at Southeast University, interested in differential geometry, geometric analysis, and the formalization of mathematical proofs. My research involves gradient estimates and nonlinear equations. I am currently studying geometric measure theory and scalar curvature.
+I am a mathematics student at Southeast University, interested in differential geometry, geometric analysis, and the formalization of mathematical proofs. I am currently studying geometric measure theory and scalar curvature.
 
 I am working on LeanGeometry to formalize geometric analysis in Lean 4. AI4Math is a collection of AI-generated research questions and exploratory arguments whose correctness, novelty, and mathematical value remain to be checked.
 
