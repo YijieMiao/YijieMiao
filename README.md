@@ -43,7 +43,7 @@ Mathematics at Southeast University
 
 **尚待确认**：内容的正确性、新颖性与研究价值均需进一步检验。
 
-[Questions & verification notes →](https://github.com/YijieMiao/AI4Math)
+<sub>整理中 · 仓库暂未公开</sub>
 
 </td>
 </tr>
