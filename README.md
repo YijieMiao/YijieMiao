@@ -39,11 +39,13 @@ Mathematics at Southeast University
 
 #### ◇ AI4Math
 
-整理 AI 生成的研究问题、初步推导与证明思路，持续记录文献核查和数学验证。
+**[复 Monge–Ampère 方程 · Lean 4](https://github.com/YijieMiao/AlmostHermitianMA-Lean)**
 
-**尚待确认**：内容的正确性、新颖性与研究价值均需进一步检验。
+紧几乎 Hermitian 流形上的全局正则性估计。仓库收录定理 1.1–1.3 的形式化证明及[复现说明](https://github.com/YijieMiao/AlmostHermitianMA-Lean/blob/main/VERIFICATION.md)。
 
-<sub>整理中 · 仓库暂未公开</sub>
+**[复 k-Hessian 方程](https://github.com/YijieMiao/Complex-Hessian-Dini) · [PDF 初稿](https://github.com/YijieMiao/Complex-Hessian-Dini/blob/main/k_hessian_dini.pdf)**
+
+这份由 GPT 6.2 Astra 生成的初稿尝试回答前稿留下的两个问题。没有先验复迹界时，Dini 条件能否控制实 Hessian？这一条件是否尖锐？**论证尚待核验。**
 
 </td>
 </tr>
@@ -59,7 +61,12 @@ Mathematics at Southeast University
 
 I am a mathematics student at Southeast University, interested in differential geometry, geometric analysis, and the formalization of mathematical proofs. I am currently studying geometric measure theory and scalar curvature.
 
-I am working on LeanGeometry to formalize geometric analysis in Lean 4. AI4Math is a collection of AI-generated research questions and exploratory arguments whose correctness, novelty, and mathematical value remain to be checked.
+I am working on LeanGeometry to formalize geometric analysis in Lean 4.
+
+The AI4Math [Monge–Ampère project](https://github.com/YijieMiao/AlmostHermitianMA-Lean) contains Lean 4 proofs of global regularity estimates on compact almost Hermitian manifolds (Theorems 1.1–1.3).
+The [complex k-Hessian draft](https://github.com/YijieMiao/Complex-Hessian-Dini) was generated entirely by GPT 6.2 Astra to explore a question left open in the earlier draft.
+Without an a priori trace bound, does a Dini modulus suffice to bound the real Hessian, and is this condition sharp?
+The arguments in the second draft remain unverified.
 
 </details>
 
