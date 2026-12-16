@@ -39,13 +39,13 @@ Mathematics at Southeast University
 
 #### ◇ AI4Math
 
-**[复 Monge–Ampère 方程 · Lean 4](https://github.com/YijieMiao/AlmostHermitianMA-Lean)**
+**复 Monge–Ampère 方程**
 
-紧几乎 Hermitian 流形上的全局正则性估计。仓库收录定理 1.1–1.3 的形式化证明及[复现说明](https://github.com/YijieMiao/AlmostHermitianMA-Lean/blob/main/VERIFICATION.md)。
+在紧几乎 Hermitian 流形上，无需预设复迹上界，Dini 条件即可给出全局实 Hessian 估计。对连续凹模，这一条件在每个固定背景上都是尖锐的。
 
-**[复 k-Hessian 方程](https://github.com/YijieMiao/Complex-Hessian-Dini) · [PDF 初稿](https://github.com/YijieMiao/Complex-Hessian-Dini/blob/main/k_hessian_dini.pdf)**
+[论文 PDF（62 页）](https://github.com/YijieMiao/AlmostHermitianMA-Lean/blob/main/ma_dini_8.pdf) · [Lean 4 证明](https://github.com/YijieMiao/AlmostHermitianMA-Lean) · [验证说明](https://github.com/YijieMiao/AlmostHermitianMA-Lean/blob/main/VERIFICATION.md)
 
-这份由 GPT 6.2 Astra 生成的初稿尝试回答前稿留下的两个问题。没有先验复迹界时，Dini 条件能否控制实 Hessian？这一条件是否尖锐？**论证尚待核验。**
+**复 k-Hessian 方程** · 正在整理中
 
 </td>
 </tr>
@@ -63,10 +63,11 @@ I am a mathematics student at Southeast University, interested in differential g
 
 I am working on LeanGeometry to formalize geometric analysis in Lean 4.
 
-The AI4Math [Monge–Ampère project](https://github.com/YijieMiao/AlmostHermitianMA-Lean) contains Lean 4 proofs of global regularity estimates on compact almost Hermitian manifolds (Theorems 1.1–1.3).
-The [complex k-Hessian draft](https://github.com/YijieMiao/Complex-Hessian-Dini) was generated entirely by GPT 6.2 Astra to explore a question left open in the earlier draft.
-Without an a priori trace bound, does a Dini modulus suffice to bound the real Hessian, and is this condition sharp?
-The arguments in the second draft remain unverified.
+The [62-page paper](https://github.com/YijieMiao/AlmostHermitianMA-Lean/blob/main/ma_dini_8.pdf) on the complex Monge–Ampère equation establishes a global real Hessian estimate on compact almost Hermitian manifolds under the Dini condition without an a priori trace bound.
+For continuous concave moduli, this condition is sharp on each fixed background.
+The [Lean 4 proofs](https://github.com/YijieMiao/AlmostHermitianMA-Lean) and [verification guide](https://github.com/YijieMiao/AlmostHermitianMA-Lean/blob/main/VERIFICATION.md) are available on GitHub.
+
+**Complex k-Hessian equation** · In preparation.
 
 </details>
 
