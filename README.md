@@ -2,7 +2,7 @@
 
 # Miao I-chieh
 
-**Differential Geometry · Geometric Analysis · Formalized Mathematics**
+**Differential Geometry · Geometric Measure Theory · Formalized Mathematics**
 
 Mathematics at Southeast University
 
@@ -14,7 +14,7 @@ Mathematics at Southeast University
 
 ### About me
 
-东南大学数学系学生。关注**微分几何、几何分析，以及数学证明的形式化**。
+东南大学数学系学生。关注**微分几何、几何测度论，以及数学证明的形式化**。
 
 最近在学习 **Geometric Measure Theory (GMT)** 与 **Scalar Curvature**。
 
