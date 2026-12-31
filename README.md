@@ -53,7 +53,7 @@ Mathematics at Southeast University
 
 ### Reading & tools
 
-- **[Koakuma — Every proof, with everything it needs.](https://github.com/YijieMiao/Koakuma)** 给出一个 Lean 4 定理名，Koakuma 会收集证明所需的本地源码，记录依赖版本，生成可独立编译的 Lake 项目。[v1.0.2](https://github.com/YijieMiao/Koakuma/releases/tag/v1.0.2) · 2026-12-31
+- **[Koakuma — Every proof, with everything it needs.](https://github.com/YijieMiao/Koakuma)** 我设计了这款 Lean 4 证明分享工具，并使用 GPT-6.3 Astra 完成了代码实现。输入定理名，Koakuma 会收集证明所需的本地源码，记录依赖版本，生成可独立编译的 Lake 项目。[v1.0.2](https://github.com/YijieMiao/Koakuma/releases/tag/v1.0.2) · 2026-12-31
 - **[Mathematical Notes](https://yijiemiao.github.io/profile.html#notes)** — 分析、几何及专题课程的学习记录。
 - **[Math Daily](https://github.com/YijieMiao/math-daily)** — 数学论文阅读、主题订阅与文献归档工具。
 
@@ -62,7 +62,7 @@ Mathematics at Southeast University
 
 I am a mathematics student at Southeast University, interested in differential geometry, geometric analysis, and the formalization of mathematical proofs. I am currently studying geometric measure theory and scalar curvature.
 
-I am working on LeanGeometry to formalize geometric analysis in Lean 4. I also designed [Koakuma](https://github.com/YijieMiao/Koakuma) to help others rebuild and check individual proofs outside the original repository.
+I am working on LeanGeometry to formalize geometric analysis in Lean 4. I also designed [Koakuma](https://github.com/YijieMiao/Koakuma) to help others rebuild and check individual proofs outside the original repository. I used GPT-6.3 Astra to implement it.
 
 The [62-page paper](https://github.com/YijieMiao/AlmostHermitianMA-Lean/blob/main/ma_dini_8.pdf) on the complex Monge–Ampère equation establishes a global real Hessian estimate on compact almost Hermitian manifolds under the Dini condition without an a priori trace bound.
 For continuous concave moduli, this condition is sharp on each fixed background.
