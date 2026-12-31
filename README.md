@@ -62,7 +62,7 @@ Mathematics at Southeast University
 
 I am a mathematics student at Southeast University, interested in differential geometry, geometric analysis, and the formalization of mathematical proofs. I am currently studying geometric measure theory and scalar curvature.
 
-I am working on LeanGeometry to formalize geometric analysis in Lean 4. I also built [Koakuma](https://github.com/YijieMiao/Koakuma) to help others rebuild and check individual proofs outside the original repository.
+I am working on LeanGeometry to formalize geometric analysis in Lean 4. I also designed [Koakuma](https://github.com/YijieMiao/Koakuma) to help others rebuild and check individual proofs outside the original repository.
 
 The [62-page paper](https://github.com/YijieMiao/AlmostHermitianMA-Lean/blob/main/ma_dini_8.pdf) on the complex Monge–Ampère equation establishes a global real Hessian estimate on compact almost Hermitian manifolds under the Dini condition without an a priori trace bound.
 For continuous concave moduli, this condition is sharp on each fixed background.
